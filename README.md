@@ -1,30 +1,6 @@
-```
-╔────────────────────────────────────────────────────────────────────────────────────────╗
-│                                                                                        │
-│                                                                                        │
-│                                                                                        │
-│         __    ____    __                                                               │
-│        /  \   \   \  /  \                                                              │
-│        \   \   \   \/   /                                                              │
-│      ___\   \___\      /                                                               │
-│     /            \    /   /\                                                           │
-│    /______________\   \  /  \                                                          │
-│         /   /      \   \/   /       ___ ___      __    ___   __  __  __                │
-│  ______/   /        \  /   /___   /' __` __`\  /'__`\ / __`\/\ \/\ \/\ \               │
-│ /         /          \/        \  /\ \/\ \/\ \/\  __//\ \L\ \ \ \_/ \_/ \              │
-│ \____    /\          /   ______/  \ \_\ \_\ \_\ \____\ \____/\ \___x___/'              │
-│     /   /  \        /   /          \/_/\/_/\/_/\/____/\/___/  \/__//__/                │
-│    /   /\   \______/___/_____                                                          │
-│    \  /  \   \              /                                                          │
-│     \/   /    \____    ____/                                                           │
-│         /      \   \   \                                                               │
-│        /   /\   \   \   \                                                              │
-│        \__/  \___\   \__/                                                              │
-│                                                                                        │
-│                                                                                        │
-│                                                                                        │
-╚────────────────────────────────────────────────────────────────────────────────────────╝
-```
+<p align="center">
+  <img src="assets/nix-snowflake-voidgirl.svg" alt="NixOS snowflake in voidgirl colors" width="200">
+</p>
 
 ![Nix](https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white) ![CFML / Lucee](https://img.shields.io/badge/CFML%20%2F%20Lucee-1F6FEB?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![QML](https://img.shields.io/badge/QML-41CD52?style=for-the-badge&logo=qt&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
 
