@@ -57,31 +57,26 @@ Hi! I build **reproducible infrastructure and developer tooling with Nix**, and 
 | **Developer environment** *(private)* | NixOS-on-WSL onboarding: one PowerShell script installs WSL, the distro and the flake config, handles auth, connects the CI as an MCP server for AI tooling, and keeps the machine updated with a timer |
 | **Client work** *(private)* | Maintained and migrated 40+ CFML / Masa CMS websites, intranets and ERP/DMS apps, including Mura → Masa upgrade guides, database and asset-path migration scripts, and Lucee datasource configs |
 
-## Personal projects ([Codeberg](https://codeberg.org/oricat))
+## Personal projects ([Codeberg](https://codeberg.org/oricat) · [GitHub](https://github.com/OriCat101))
 
 | Project | What it is | Tech |
 |---|---|---|
 | **[nix-workstation](https://codeberg.org/oricat/nix-workstation)** | My NixOS config for several machines (M1 MacBook on Asahi, an HPE ML110 server with an Intel B580, a ThinkPad, a Surface), including a portable Emacs machine on a ClockworkPi uConsole | Nix, Emacs Lisp |
 | **[nix-smf](https://codeberg.org/oricat/nix-smf)** | Self-hosted home server: Matrix and bridges, Navidrome, Prometheus/Grafana, monitored backups, sops secrets, remote builder, auto-update | Nix |
+| **[opendeck-t2](https://github.com/OriCat101/opendeck-t2)** | Turns the MacBook Touch Bar into an OpenDeck key device on Asahi Linux. Drives the `adp` DRM panel and reads `apple_z2` touch input, no root needed | Rust, Linux DRM / evdev |
 | **[Meowby-R1](https://codeberg.org/oricat/Meowby-R1)** | Reproducible firmware mods for the HiBy R1 music player (Ingenic X1600 MIPS SoC, CS43131 DAC). The repo stores only patch overlays, and Nix apps unpack, diff and repack the firmware image. | Nix, Shell |
+| **[twint-gms-patcher](https://github.com/OriCat101/twint-gms-patcher)** | Patches TWINT's Google Play services launch check out of the APK's smali, so the app runs on de-Googled phones. It matches stable signatures and aborts rather than emit a half-patched APK | Rust, Android / smali |
+| **[openroam](https://github.com/OriCat101/openroam)** | Research and note-taking agent for org-roam: one flake bundles opencode, a Nix-packaged org-roam MCP server and Proton Lumo through [lumo-tamer-nix](https://github.com/OriCat101/lumo-tamer-nix) | Nix, MCP |
 | **[sparkly-glasses](https://codeberg.org/oricat/sparkly-glasses)** | Python driver and BLE protocol documentation for LED "shining glasses" | Python, BLE |
 | **[jetson-bornhack-stufss](https://codeberg.org/oricat/jetson-bornhack-stufss)** | NixOS running on an NVIDIA Jetson (BornHack) | Nix |
+| **[emcore.el](https://github.com/OriCat101/emcore.el)** | Emacs client for the company ERP's REST API: org-mode tickets, time tracking mirrored from org-clock, reports and MFA login replay | Emacs Lisp |
 | **[asahi-firmware](https://codeberg.org/oricat/asahi-firmware)** | Apple Silicon firmware downloader for Asahi Linux, packaged as a Nix flake | Python, Nix |
 | **[cfcomplete.nvim](https://codeberg.org/oricat/cfcomplete.nvim)** | ColdFusion completion source for Neovim, built from cfdocs data | Lua |
+| **[mosparo-cf-client](https://github.com/OriCat101/mosparo-cf-client)** | CFML client for the mosparo spam-protection API | CFML |
+| **[opendeck-cmdlabel](https://github.com/OriCat101/opendeck-cmdlabel)** | OpenDeck plugin that shows live command output as key titles or images | JavaScript |
 | **[sillyShell](https://codeberg.org/oricat/sillyShell)** | Quickshell desktop bar | QML, Nix |
 | **[wisps.pink](https://codeberg.org/oricat/wisps.pink)** | My website, generated with Nix | Nix, CSS |
 | **[prsk-cursors-nix](https://codeberg.org/oricat/prsk-cursors-nix)** | Project Sekai cursor themes packaged for Nix | Nix |
-
-## Personal projects ([GitHub](https://github.com/OriCat101))
-
-| Project | What it is | Tech |
-|---|---|---|
-| **[opendeck-t2](https://github.com/OriCat101/opendeck-t2)** | Turns the MacBook Touch Bar into an OpenDeck key device on Asahi Linux. Drives the `adp` DRM panel and reads `apple_z2` touch input, no root needed | Rust, Linux DRM / evdev |
-| **[twint-gms-patcher](https://github.com/OriCat101/twint-gms-patcher)** | Patches TWINT's Google Play services launch check out of the APK's smali, so the app runs on de-Googled phones. It matches stable signatures and aborts rather than emit a half-patched APK | Rust, Android / smali |
-| **[openroam](https://github.com/OriCat101/openroam)** | Research and note-taking agent for org-roam: one flake bundles opencode, a Nix-packaged org-roam MCP server and Proton Lumo through [lumo-tamer-nix](https://github.com/OriCat101/lumo-tamer-nix) | Nix, MCP |
-| **[emcore.el](https://github.com/OriCat101/emcore.el)** | Emacs client for the company ERP's REST API: org-mode tickets, time tracking mirrored from org-clock, reports and MFA login replay | Emacs Lisp |
-| **[opendeck-cmdlabel](https://github.com/OriCat101/opendeck-cmdlabel)** | OpenDeck plugin that shows live command output as key titles or images | JavaScript |
-| **[mosparo-cf-client](https://github.com/OriCat101/mosparo-cf-client)** | CFML client for the mosparo spam-protection API | CFML |
 
 ## Open-source contributions
 
